@@ -14,7 +14,7 @@ author_profile: false
   <summary>Abstract</summary>
 How do housing markets respond to climate risk regulation? I study France’s Risk Prevention Plans, which combine risk disclosure with mandated adaptation. I focus on shrink-swell risk, a pervasive yet low-salience hazard. Using geocoded plans linked to property transactions and building permits, I find that they reduce authorized residential floor space by 9.2% and generate contrasting price responses. Existing homes experience price discounts of 12.4\%, while homes built under protective building standards command a premium of 12.5%, consistent with households valuing protection. Using a spatial equilibrium model, I find that adding mandated adaptation to disclosure raises household welfare by 3.3% at full stock adjustment. I then calculate households’ willingness to pay for immediate protection of existing homes and find that it falls below the benchmark costs of major structural retrofits, highlighting a trade-off between incorporating protection through new construction and accelerating adaptation through more costly retrofits
 
-  ![Risk Prevention Plans](/images/RGA.jpg)
+  ![Risk Prevention Plans](/images/RGA.jpg){: style="width: 70%; max-width: 500px; display: block; margin: 20px auto;"}
 
   Broad audience writing (earlier versions of the project): [*Regards Croisés sur l'Economie*](https://blogs.alternatives-economiques.fr/rcerevue/2019/10/14/incendie-de-l-usine-lubrizol-comment-prevenir-les-risques-industriels)
 
@@ -33,7 +33,7 @@ How do housing markets respond to climate risk regulation? I study France’s Ri
 When a national government relaxes a local regulation, do local officials comply, or find other ways to keep the same rules in place? We study a 2014 French reform that abolished floor area ratios (FAR), a widely used cap on building density, with the explicit goal of expanding housing construction. We assemble a new geospatial panel tracking three zoning tools --- floor area ratios, building heights, and coverage ratios --- over 15 years across 118 municipalities in the Paris region, linked to building permits, housing stock, and transaction prices. Comparing municipalities where FAR existed before the reform to those where it did not, we show that local governments offset the deregulation by tightening the two instruments they retained: maximum heights fell, coverage ratios tightened, and permit denials rose. Density did not increase in previously regulated areas, and we detect no effect on prices, consistent with the limited change in supply. The regulatory tightening was strongest where mayors faced closer elections and where property values are higher, not where mayors belong to parties opposing the reforming government, pointing to electoral accountability rather than partisanship. Top-down deregulation can therefore be substantially undercut when local governments retain complementary instruments, suggesting reforms must either limit local discretion directly or realign local incentives.
 
   #### Difference between observed FAR from building permits and regulatory FAR values, before and after the 2014 reform
-  ![Difference between observed and regulatory FAR, before and after removal](/images/bunching_cos.png)
+  ![Difference between observed and regulatory FAR, before and after removal](/images/bunching_cos.png){: style="width: 70%; max-width: 500px; display: block; margin: 20px auto;"}
   </details>
 
 
@@ -45,9 +45,14 @@ When a national government relaxes a local regulation, do local officials comply
 Estimates of urban land values typically rely on plots purchased for single-family houses, the only segment systematically observed in public data. This paper combines the universe of French real-estate transactions with the digitized cadaster to develop a new transaction-level methodology for identifying land acquired for residential development between 2010 and 2019, distinguishing single-family from multifamily parcels. Multifamily parcels account for only 5% of transactions but 55% of new housing units and imply central land values three to four times higher than estimates based on single-family plots alone. Over the decade, adjusted multifamily land prices rose by about 50%, compared with about 10% for single-family land.
 
   #### Evolution of single-family and multi-family land prices in France, 2010-2019
-  ![Single-family land prices](/images/landprice_single.png)
-  
-  ![Multi-family land prices](/images/landprice_multi.png)
+<div style="display: flex; gap: 15px; justify-content: center; align-items: flex-start;">
+  <img src="/images/landprice_single.png"
+       alt="Single-family land prices"
+       style="width: 47%; max-width: 350px;">
+  <img src="/images/landprice_multi.png"
+       alt="Multi-family land prices"
+       style="width: 47%; max-width: 350px;">
+</div>
   </details>
 
 
