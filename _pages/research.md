@@ -42,7 +42,7 @@ When a national government relaxes a local regulation, do local officials comply
   with [Guillaume Chapelle](https://sites.google.com/view/guillaume-chapelle/home){:target="_blank"}, [Arthur Lemoine](https://fr.linkedin.com/in/arthur-lemoine-b1859b193){:target="_blank"}, [Alain Trannoy](https://perso.amse-aixmarseille.fr/trannoy/){:target="_blank"}, and [Etienne Wasmer](https://sites.google.com/site/etiennewasmer/home){:target="_blank"} (Submitted)
 
   <details markdown="1">
-  <summary style="margin-bottom: 15px;">Abstract</summary>
+  <summary>Abstract</summary>
 
   Estimates of urban land values typically rely on plots purchased for single-family houses, the only segment systematically observed in public data. This paper combines the universe of French real-estate transactions with the digitized cadaster to develop a new transaction-level methodology for identifying land acquired for residential development between 2010 and 2019, distinguishing single-family from multifamily parcels. Multifamily parcels account for only 5% of transactions but 55% of new housing units and imply central land values three to four times higher than estimates based on single-family plots alone. Over the decade, adjusted multifamily land prices rose by about 50%, compared with about 10% for single-family land.
 
